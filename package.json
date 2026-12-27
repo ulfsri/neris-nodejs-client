@@ -1,6 +1,6 @@
 {
   "name": "@ulfsri/neris-nodejs-client",
-  "version": "1.0.21",
+  "version": "1.0.22",
   "description": "API client, authentication middleware, and binding for the Neris OpenAPI service",
   "files": [
     "dist"
@@ -36,7 +36,11 @@
     "fsri",
     "ulfsri"
   ],
-  "author": "thomas.messbauer@ul.org",
+  "author": {
+    "name": "NERIS Development Team",
+    "email": "neris@ul.org",
+    "url": "https://neris.fsri.org"
+  },
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/ulfsri/neris-nodejs-client/issues"
@@ -54,12 +58,12 @@
     "@types/shpjs": "^3.4.7",
     "chalk": "^5.6.2",
     "commander": "^13.1.0",
-    "copyfiles-ng": "^2.4.7",
+    "copyfiles-ng": "^2.4.9",
     "dotenv": "^16.6.1",
     "msw": "^2.15.0",
     "openapi-typescript": "^7.13.0",
     "openapi-typescript-fetch": "^2.2.1",
-    "prettier": "^3.9.6",
+    "prettier": "^3.10.3",
     "shpjs": "^6.2.0",
     "standard-version": "^9.5.0",
     "typescript": "^5.9.3",

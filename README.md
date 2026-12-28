@@ -15,6 +15,13 @@ This project contains packages for leveraging the NERIS API.
 - Open to contributions. Please start from [the issue tracker](https://github.com/ulfsri/neris-nodejs-client/issues), especially if a proposed change is large. We can help determine if a change belongs here or in a fork.
 - Used by the NERIS development team internally.
 
+## Requirements
+
+- Node.js 22.12.0 or later
+- npm, included with Node.js
+
+The Node.js version requirement is defined in [`package.json`](./package.json).
+
 ## Installation
 
 This project uses `npm` because it is standard and included with NodeJS by default. There are other package managers out there and you might prefer one of them. This is a great reason to consider forking the repo.
